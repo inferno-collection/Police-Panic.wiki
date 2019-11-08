@@ -1,0 +1,5 @@
+* [Home](https://github.com/inferno-collection/Police-Panic/wiki)
+* [Installation Guide](https://github.com/inferno-collection/Police-Panic/wiki/Installation-Guide)
+* [Command List](https://github.com/inferno-collection/Police-Panic/wiki/Command-List)
+* [Tutorials](https://github.com/inferno-collection/Police-Panic/wiki/Tutorials)
+  * [Whitelisting](https://github.com/inferno-collection/Police-Panic/wiki/Whitelisting)
