@@ -31,7 +31,7 @@ By default, the whitelist.json file contains one entry, as seen here:
 * `panic` - Whether or not this person can use the panic command
 * `panictune` - Whether or not this person can use the panictune command
 * `panicwhitelist` - Whether or not this person can use the panicwhitelist and panicunwhitelist command
-* `autotune` - Whether or not this person is auto-tuned into the panic channel when
+* `autotune` - Whether or not this person is auto-tuned into the panic channel when they join the server (assuming the global option for this is enabled in the configuration)
 
 PLEASE NOTE: You **do not need to list every command**, only the commands you want the person to have access to, not listing a command will deny them access to that command.
 
