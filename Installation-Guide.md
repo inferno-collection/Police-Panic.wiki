@@ -14,4 +14,4 @@ start inferno-police-panic
 
 Note: **Whitelisting is disabled by default**, for info on how to configure it, [see this wiki page](https://github.com/inferno-collection/Police-Panic/wiki/Whitelisting). Also, please note that all Inferno Collection resources are stored in the "[inferno collection]" folder, and as you add more Inferno Collection resources, you can just merge the new resources with the old ones.
 
-If you have any troubles, suggestions, feedback, etc, please [check the Wiki](https://github.com/inferno-collection/Police-Panic/wiki), [create a new issue](https://github.com/inferno-collection/Fire-EMS-Pager/issues/new/choose), and/or [contact us on Discord](https://discord.gg/5GZ3Jzt).
+If you have any troubles, suggestions, feedback, etc, please [check the Wiki](https://github.com/inferno-collection/Police-Panic/wiki), [create a new issue](https://github.com/inferno-collection/Police-Panic/issues/new/choose), and/or [contact us on Discord](https://discord.gg/5GZ3Jzt).
