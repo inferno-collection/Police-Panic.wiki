@@ -66,6 +66,8 @@ You can also use the `/panicwhitelist` and `/panicunwhitelist` in-game, however,
 [{"steamhex":"steam:123","panic":true,"panictune":true,"panicwhitelist":true,"autotune":true},{"steamhex":"steam:456","panic":true,"panictune":true,"panicwhitelist":true,"autotune":true},{"steamhex":"steam:789","panic":true,"panictune":true,"panicwhitelist":true,"autotune":true}]
 ```
 
+To use `/panicwhitelist`, simply type `/panicwhitelist`, followed by the server ID of the user, or any user's steamhex, then the commands you want them to have access to. For example: `/panicwhitelist 5 panic panictune`.
+
 ***
 ### Ace Permissions
 
